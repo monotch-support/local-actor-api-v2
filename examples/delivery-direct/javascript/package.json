@@ -1,0 +1,15 @@
+{
+  "name": "delivery-direct-example",
+  "version": "1.0.0",
+  "description": "JavaScript example for directly connecting to a known AMQP endpoint for data delivery",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "rhea": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

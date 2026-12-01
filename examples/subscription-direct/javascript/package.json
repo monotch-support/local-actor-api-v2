@@ -1,0 +1,20 @@
+{
+  "name": "subscription-direct-example",
+  "version": "1.0.0",
+  "description": "AMQP 1.0 subscription direct example using rhea",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "rhea": "^3.0.2"
+  },
+  "keywords": [
+    "amqp",
+    "subscription",
+    "rhea",
+    "messaging"
+  ],
+  "author": "",
+  "license": "ISC"
+}
